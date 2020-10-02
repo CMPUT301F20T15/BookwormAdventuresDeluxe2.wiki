@@ -89,19 +89,19 @@ As an owner, I want to receive a returned book by scanning the book ISBN code to
 
 ### Photographs
 
-**US 08.01.01**
+**US 08.01.01**  
 As an owner, I want to optionally attach a photograph to a book of mine.
 
-**US 08.02.01**
+**US 08.02.01**  
 As an owner, I want to delete any attached photograph for a book of mine.
 
-**US 08.03.01**
+**US 08.03.01**  
 As an owner or borrower, I want to view any attached photograph for a book.
 
 ### Location
 
-**US 09.01.01**
+**US 09.01.01**  
 As an owner, I want to specify a geo location on a map of where to receive a book when I accept a request on the book.
 
-**US 09.02.01**
+**US 09.02.01**  
 As a borrower, I want to view the geo location of where to receive a book I will be borrowing.
