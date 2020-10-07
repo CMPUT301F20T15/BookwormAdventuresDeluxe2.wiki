@@ -9,7 +9,7 @@ Rationale: Users have a button in MyBooksActivity that sends intent to and opens
 
 **US 01.02.01** - **_As an owner, I want the book description by scanning it off the book (at least the ISBN)._**
 
-Rationale: ***********
+Rationale: *********** prof said i want the description to pop up after scanning the ISBN-- so check database objects with corresponding ISBN
 
 **US 01.03.01** - **_As an owner or borrower, I want a book to have a status to be one of: available, requested, accepted, or borrowed._**
 
