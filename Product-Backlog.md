@@ -17,8 +17,7 @@ Rationale: Book objects have an additional attribute of 'Status' in the database
 
 &emsp;&emsp;'available' = Initial Status upon Owner completion of CreateBookActivity. Also the Status after completion of ReturningScanActivity. Book is visible to Borrowers.
     
-&emsp;&emsp;'requested' = Borrower can set the Status of an available Book to 'requested'. Owner will be able to see Borrower's request and username  
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;Book is still visible to other Borrowers. *************
+&emsp;&emsp;'requested' = Borrower can set the Status of an available Book to 'requested'. Owner will be able to see Borrower's request and username. Book is still visible to other Borrowers. *************
     
 &emsp;&emsp;'accepted' =  Owner has accepted Borrower's request. Book is no longer visible to other Borrowers.
     
