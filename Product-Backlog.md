@@ -1,36 +1,60 @@
-### Books
+**************** = needs more thought
+*username is passed into every activity after login success
 
-**US 01.01.01**  
-As an owner, I want to add a book in my books, each denoted with a clear, suitable description (at least title, author, and ISBN).
+## Books
 
-**US 01.02.01**  
-As an owner, I want the book description by scanning it off the book (at least the ISBN).
+**US 01.01.01** - **_As an owner, I want to add a book in my books, each denoted with a clear, suitable description (at least title, author, and ISBN)._**
 
-**US 01.03.01**  
-As an owner or borrower, I want a book to have a status to be one of: available, requested, accepted, or borrowed.
+Rationale: Users have a button in MyBooksActivity that sends intent to and opens CreateBookActivity with their username attached. This allows them to create a Book object under their username in the database. CreateBookActivity requires input of at least title, author and ISBN to complete.
 
-**US 01.04.01**  
-As an owner, I want to view a list of all my books, and their descriptions, statuses, and current borrowers.
+**US 01.02.01** - **_As an owner, I want the book description by scanning it off the book (at least the ISBN)._**
 
-**US 01.05.01**  
-As an owner, I want to view a list of all my books, filtered by status.
+Rationale: ***********
 
-**US 01.06.01**  
-As an owner, I want to view and edit a book description in my books.
+**US 01.03.01** - **_As an owner or borrower, I want a book to have a status to be one of: available, requested, accepted, or borrowed._**
 
-**US 01.07.01**  
-As an owner, I want to delete a book in my books.
+Rationale: Book objects have an additional attribute of 'Status' in the database, possible fields for Status are:    
 
-### User profile
+&emsp;&emsp;'available' = Initial Status upon Owner completion of CreateBookActivity. Also the Status after completion of ReturningScanActivity. Book is visible to Borrowers.
+    
+&emsp;&emsp;'requested' = Borrower can set the Status of an available Book to 'requested'. Owner will be able to see Borrower's request and username  
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;Book is still visible to other Borrowers. *************
+    
+&emsp;&emsp;'accepted' =  Owner has accepted Borrower's request. Book is no longer visible to other Borrowers.
+    
+&emsp;&emsp;'borrowed' = Borrower is in possession of Owner's Book. Status is set after Owner and Borrow complete LendingScanActivity.
 
-**US 02.01.01**  
-As an owner or borrower, I want a profile with a unique username and my contact information.
+**US 01.04.01** - **_As an owner, I want to view a list of all my books, and their descriptions, statuses, and current borrowers._**
 
-**US 02.02.01**  
-As an owner or borrower, I want to edit the contact information in my profile.
+Rationale: Users in MyBooksActivity can see a list of all the Books they own. Each Book in the list also displays Status, and if applicable, the current Borrower.  
+*************** auto sort books?
 
-**US 02.03.01**  
-As an owner or borrower, I want to retrieve and show the profile of a presented username.
+**US 01.05.01** - **_As an owner, I want to view a list of all my books, filtered by status._**
+
+Rationale: Each User in MyBooksActivity is able to select a filter option to view only Books with a specific Status.
+
+**US 01.06.01** - **_As an owner, I want to view and edit a book description in my books._**
+
+Rationale: Users are able to select Books in the MyBooksActivity list which sends intent to EditBookActivity with the Book passed.
+
+**US 01.07.01** - **_As an owner, I want to delete a book in my books._**
+
+Rationale: Users are able to delete a Book from the database in EditBookActivity  
+************ or MyBooksActivity longpress to delete+YESNOdialog/recyclerview slide to delete
+
+## User profile
+
+**US 02.01.01** - **_As an owner or borrower, I want a profile with a unique username and my contact information._**
+
+Rationale: Users have access to CreateAccountActivity which is opened from LoginActivity. CreateAccountActivity requires input of desired username, email, phone number, and two matching passwords to complete. Database is searched for input username and the activity notifies the User if username already taken. Otherwise the account is created in the database.
+
+**US 02.02.01** - **_As an owner or borrower, I want to edit the contact information in my profile._**
+
+Rationale: Users are able to open EditProfileActivity from MyBooksActivity. MyBooksActivity contains their username and this is passed to EditProfileActivity in order to pull their information from the database. In EditProfileActivity, Users can edit any of their information except username. Prompt for confirmation when user clicks 'Save Changes' and edit database upon confirmation.
+
+**US 02.03.01** - **_As an owner or borrower, I want to retrieve and show the profile of a presented username._**
+
+Rationale: Borrowers are able to view an Owner's profile by clicking the visible username when requesting a Book. Similarly, Owners are able to view a Borrower's profile by clicking the visible username when accepting a request.
 
 ### Searching
 
