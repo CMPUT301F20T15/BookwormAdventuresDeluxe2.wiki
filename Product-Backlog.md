@@ -9,8 +9,8 @@ Rationale: Owners can add a new Book to their collection by providing the requir
 
 **US 01.02.01** - **_As an owner, I want the book description by scanning it off the book (at least the ISBN)._**
 
-Rationale: Owners can scan a book with the camera to pick up the ISBN
-*********** prof said i want the description to pop up after scanning the ISBN-- so check database objects with corresponding ISBN
+Rationale: Owners can scan a book with the camera to pick up the ISBN  
+******************* prof said "i want the description to pop up after scanning the ISBN"-- so check database objects with corresponding ISBN????
 
 **US 01.03.01** - **_As an owner or borrower, I want a book to have a status to be one of: available, requested, accepted, or borrowed._**
 
