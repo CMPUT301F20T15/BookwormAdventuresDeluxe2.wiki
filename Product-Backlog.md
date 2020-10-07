@@ -5,32 +5,32 @@
 
 **US 01.01.01** - **_As an owner, I want to add a book in my books, each denoted with a clear, suitable description (at least title, author, and ISBN)._**
 
-Rationale: Owners can add a new Book to their collection by providing the required information.
+Rationale:  
 
 **US 01.02.01** - **_As an owner, I want the book description by scanning it off the book (at least the ISBN)._**
 
-Rationale: Owners can scan a book with the camera to pick up the ISBN  
+Rationale:  
 ******************* prof said "i want the description to pop up after scanning the ISBN"-- so check database objects with corresponding ISBN????
 
 **US 01.03.01** - **_As an owner or borrower, I want a book to have a status to be one of: available, requested, accepted, or borrowed._**
 
-Rationale: Owners can track the status of their books.
+Rationale: 
 
 **US 01.04.01** - **_As an owner, I want to view a list of all my books, and their descriptions, statuses, and current borrowers._**
 
-Rationale: Owners have a list view with information regarding their books.
+Rationale:  
 
 **US 01.05.01** - **_As an owner, I want to view a list of all my books, filtered by status._**
 
-Rationale: Owners can filter their list of books matching a specified status.
+Rationale:  
 
 **US 01.06.01** - **_As an owner, I want to view and edit a book description in my books._**
 
-Rationale: Owners can make changes to their Book descriptions.
+Rationale:  
 
 **US 01.07.01** - **_As an owner, I want to delete a book in my books._**
 
-Rationale: Owners can delete a Book from their owned Books
+Rationale:  
 
 
 ## User profile
