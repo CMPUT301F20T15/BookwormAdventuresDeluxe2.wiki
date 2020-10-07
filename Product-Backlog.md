@@ -1,4 +1,4 @@
-**************** = needs more thought
+**************** = needs more thought  
 *username is passed into every activity after login success
 
 ## Books
@@ -15,13 +15,15 @@ Rationale: ***********
 
 Rationale: Book objects have an additional attribute of 'Status' in the database, possible fields for Status are:    
 
-&emsp;&emsp;'available' = Initial Status upon Owner completion of CreateBookActivity. Also the Status after completion of ReturningScanActivity. Book is visible to Borrowers.
+&emsp;&emsp;'available' = Initial Status upon Owner completion of CreateBookActivity. Also becomes the Status after completion of ReturningScanActivity. Book is visible to Borrowers.
     
 &emsp;&emsp;'requested' = Borrower can set the Status of an available Book to 'requested'. Owner will be able to see Borrower's request and username. Book is still visible to other Borrowers. *************
     
 &emsp;&emsp;'accepted' =  Owner has accepted Borrower's request. Book is no longer visible to other Borrowers.
     
 &emsp;&emsp;'borrowed' = Borrower is in possession of Owner's Book. Status is set after Owner and Borrow complete LendingScanActivity.
+
+****************** statuses have colours
 
 **US 01.04.01** - **_As an owner, I want to view a list of all my books, and their descriptions, statuses, and current borrowers._**
 
@@ -55,13 +57,15 @@ Rationale: Users are able to open EditProfileActivity from MyBooksActivity. MyBo
 
 Rationale: Borrowers are able to view an Owner's profile by clicking the visible username when requesting a Book. Similarly, Owners are able to view a Borrower's profile by clicking the visible username when accepting a request.
 
-### Searching
+## Searching
 
-**US 03.01.01**  
-As a borrower, I want to specify a keyword, and search for all books that are not currently accepted or borrowed whose description contains the keyword.
+**US 03.01.01** - **_As a borrower, I want to specify a keyword, and search for all books that are not currently accepted or borrowed whose description contains the keyword._**
 
-**US 03.02.01**  
-As a borrower, I want search results to show each book with its description, owner username, and status.
+Rationale: From MyBooksActivity, Users can start SearchBooksActivity where they can input a string to search the database. The search only returns matching Book objects that they don't own, with the Status 'available' or 'requested'. Results are displayed to the User in a list similar to MyBooksActivity.
+
+**US 03.02.01** - **_As a borrower, I want search results to show each book with its description, owner username, and status._**
+
+Rationale: After searching, the results displayed in SearchBooksActivity are clickable and display the Book's details and photo if applicable. The Owner's username is also displayed and is clickable. The status is displayed as a coloured icon or text.
 
 ### Requesting
 
