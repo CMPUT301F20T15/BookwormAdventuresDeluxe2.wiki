@@ -99,7 +99,7 @@ Story Points: 1
 
 **US 04.04.01** - **_As an owner, I want to view all the requests on one of my books._**
 
-Rationale: So that owners have listView of the requests that have been made on a particular book and decide to accept one.\
+Rationale: So that owners have a list view of the requests that have been made on a particular book and decide to accept one.\
 Risk: Low\
 Story Points: 2
 
@@ -133,7 +133,7 @@ Story Points: 2
 
 **US 06.01.01** - **_As an owner, I want to hand over a book by scanning the book ISBN code and denoting the book as borrowed._**
 
-Rationale: So that owners can easily scan the ISBN to avoid any mistake and denote the correct book as borrowed.\
+Rationale: So that owners can scan the ISBN to ensure the correct book is handed over.\
 Risk: High\
 Story Points: 2
 
@@ -145,7 +145,7 @@ Story Points: 2
 
 **US 06.03.01** - **_As a borrower, I want to view a list of books I am borrowing, each book with its description and owner username._**
 
-Rationale: So that the borrower can see all their borrowed books, find information about the owners and remember to return the books.\
+Rationale: So that the borrower can see all of their borrowed books, find information about the owners and remember to return the books.\
 Risk: Medium\
 Story Points: 2
 
@@ -172,6 +172,7 @@ Risk: Low\
 Story Points: 2
 
 **US 08.02.01** - **_As an owner, I want to delete any attached photograph for a book of mine._**
+
 Rationale: So that owners can remove an incorrect or outdated picture.\
 Risk: Low\
 Story Points: 2
@@ -192,6 +193,6 @@ Story Points: 3
 
 **US 09.02.01** - **_As a borrower, I want to view the geo location of where to receive a book I will be borrowing._**
 
-Rationale: So that a borrower knows where to pick up a book.\
+Rationale: So that borrowers know where to pick up a book.\
 Risk: High\
 Story Points: 3
