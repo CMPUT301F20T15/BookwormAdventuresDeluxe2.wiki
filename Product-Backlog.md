@@ -1,4 +1,3 @@
-**************** = needs more thought  
 *username is passed into every activity after login success
 
 ## Books
