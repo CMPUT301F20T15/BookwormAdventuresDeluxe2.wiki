@@ -2,85 +2,120 @@
 
 **US 01.01.01** - **_As an owner, I want to add a book in my books, each denoted with a clear, suitable description (at least title, author, and ISBN)._**
 
-Rationale:  
+Rationale: So that owners can add a new book to their collection by providing the required information and scanning the ISBN with the camera.
+Risk: Low
+Story Points: 3
 
 **US 01.02.01** - **_As an owner, I want the book description by scanning it off the book (at least the ISBN)._**
 
-Rationale:  
-******************* prof said "i want the description to pop up after scanning the ISBN"-- so check database objects with corresponding ISBN????
+Rationale: So that owners can scan a book with the camera to pick up the ISBN and avoid any mistake. Also automates the user's ability to select a book.
+Risk: High
+Story Points: 5
 
 **US 01.03.01** - **_As an owner or borrower, I want a book to have a status to be one of: available, requested, accepted, or borrowed._**
 
-Rationale: 
+Rationale: So that owners can track the status of their books.
+Risk: Low
+Story Points: 1
 
 **US 01.04.01** - **_As an owner, I want to view a list of all my books, and their descriptions, statuses, and current borrowers._**
 
-Rationale:  
+Rationale: So that owners can have a list view with information regarding their books and update the description if necessary.
+Risk: Low
+Story Points: 2
 
 **US 01.05.01** - **_As an owner, I want to view a list of all my books, filtered by status._**
 
-Rationale:  
+Rationale: So that owners can find a list of books matching a specified status.
+Risk: Medium
+Story Points: 3
 
 **US 01.06.01** - **_As an owner, I want to view and edit a book description in my books._**
 
-Rationale:  
+Rationale: So that owners can make corrective changes to their books.
+Risk: Low
+Story Points: 3
 
 **US 01.07.01** - **_As an owner, I want to delete a book in my books._**
 
-Rationale:  
+Rationale: So that owners can make a book unavailable for new borrow requests.
+Risk: Low
+Story Points: 1
 
 
 ## User profile
 
 **US 02.01.01** - **_As an owner or borrower, I want a profile with a unique username and my contact information._**
 
-Rationale:
+Rationale: So that users can have personal accounts with their information to keep track of their actions.
+Risk: Medium
+Story Points: 2
  
 **US 02.02.01** - **_As an owner or borrower, I want to edit the contact information in my profile._**
 
-Rationale: 
+Rationale: So that owners can make changes to update their contact information.
+Risk: Low
+Story Points: 1
 
 **US 02.03.01** - **_As an owner or borrower, I want to retrieve and show the profile of a presented username._**
 
-Rationale:
+Rationale: So that users can click on a presented username to view contact information of the user.
+Risk: Medium
+Story Points: 2
 
 ## Searching
 
 **US 03.01.01** - **_As a borrower, I want to specify a keyword, and search for all books that are not currently accepted or borrowed whose description contains the keyword._**
 
-Rationale: 
+Rationale: So that borrowers can search for books available using a keyword and eliminate unwanted results.
+Risk: High
+Story Points: 3
 
 **US 03.02.01** - **_As a borrower, I want search results to show each book with its description, owner username, and status._**
 
-Rationale: 
+Rationale: So that borrowers have a list view with information about the books available and choose to send a borrow request based on the status.
+Risk: Medium
+Story Points: 2
 
 ## Requesting
 
 **US 04.01.01** - **_As a borrower, I want to request a book that is not currently accepted or borrowed._**
 
-Rationale: 
+Rationale: So that borrowers can send a borrow request to the owner of a book and avoid requesting an unavailable book.
+Risk: Low
+Story Points: 2
 
 **US 04.02.01** - **_As a borrower, I want to view a list of books I have requested, each book with its description, owner username, and status._**
 
-Rationale: 
+Rationale: So that borrowers can keep track of their request, find information about the owners, and see if any request was declined.
+Risk: Low
+Story Points: 2
 
 **US 04.03.01** - **_As an owner, I want to be notified of a request._**
 
-Rationale: 
+Rationale: So that owners are aware of new requests on their books.
+Risk: Low
+Story Points: 1
 
 **US 04.04.01** - **_As an owner, I want to view all the requests on one of my books._**
 
-Rationale: 
+Rationale: So that owners have listView of the requests that have been made on a particular book and decide to accept one.
+Risk: Low
+Story Points: 2
 
 ## Accepting
 
 **US 05.01.01** - **_As an owner, I want to accept a request on one of my books. (Any other requests on the book are declined.)_**
 
-Rationale: 
+Rationale: So that we can “complete” the process of lending a book. Should notify all users who have made a request including those who were declined.
+Risk: Medium
+Story Points: 2
 
 **US 05.02.01** - **_As an owner, I want to decline a request on one of my books._**
 
-Rationale: 
+Rationale: So that the person who requested knows that they won’t be able to borrow the book
+Risk: Medium
+Story Points: 2
 
 **US 05.03.01** - **_As a borrower, I want to be notified of an accepted request._**
 
