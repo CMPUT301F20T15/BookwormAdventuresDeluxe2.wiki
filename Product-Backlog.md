@@ -67,7 +67,7 @@ Story Points: 2
 
 **US 03.01.01** - **_As a borrower, I want to specify a keyword, and search for all books that are not currently accepted or borrowed whose description contains the keyword._**
 
-Rationale: So that borrowers can search for books available using a keyword and eliminate unwanted results.\
+Rationale: So that borrowers can search for books available using a keyword and refine search results.\
 Risk: High\
 Story Points: 3
 
