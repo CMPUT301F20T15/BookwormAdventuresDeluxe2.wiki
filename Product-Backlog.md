@@ -1,5 +1,3 @@
-*username is passed into every activity after login success
-
 ## Books
 
 **US 01.01.01** - **_As an owner, I want to add a book in my books, each denoted with a clear, suitable description (at least title, author, and ISBN)._**
