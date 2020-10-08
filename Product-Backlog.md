@@ -59,7 +59,7 @@ Story Points: 1
 
 **US 02.03.01** - **_As an owner or borrower, I want to retrieve and show the profile of a presented username._**
 
-Rationale: So that users can click on a presented username to view contact information of the user.\
+Rationale: So that users can click on a presented username to view the contact information of the user.\
 Risk: Medium\
 Story Points: 2
 
@@ -107,7 +107,7 @@ Story Points: 2
 
 **US 05.01.01** - **_As an owner, I want to accept a request on one of my books. (Any other requests on the book are declined.)_**
 
-Rationale: So that we can “complete” the process of lending a book. Should notify all users who have made a request including those who were declined.\
+Rationale: So that we can “complete” the process of lending a book. Should notify all users who have requested including those who were declined.\
 Risk: Medium\
 Story Points: 2
 
@@ -133,19 +133,19 @@ Story Points: 2
 
 **US 06.01.01** - **_As an owner, I want to hand over a book by scanning the book ISBN code and denoting the book as borrowed._**
 
-Rationale: So that owners are able to easily scan the ISBN to avoid any mistake and denote the correct book as borrowed.\
+Rationale: So that owners can easily scan the ISBN to avoid any mistake and denote the correct book as borrowed.\
 Risk: High\
 Story Points: 2
 
 **US 06.02.01** - **_As a borrower, I want to receive an accepted book by scanning the book ISBN code to confirm I have borrowed it._**
 
-Rationale: So that borrowers are able to scan the ISBN to ensure the right book is borrowed when receiving a book.\
+Rationale: So that borrowers can scan the ISBN to ensure the right book is borrowed when receiving a book.\
 Risk: High\
 Story Points: 2
 
 **US 06.03.01** - **_As a borrower, I want to view a list of books I am borrowing, each book with its description and owner username._**
 
-Rationale: So that the borrower can see all their borrowed books, find information about the owners, and remember to return the books.\
+Rationale: So that the borrower can see all their borrowed books, find information about the owners and remember to return the books.\
 Risk: Medium\
 Story Points: 2
 
