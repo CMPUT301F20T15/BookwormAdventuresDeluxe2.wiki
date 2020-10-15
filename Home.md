@@ -1,6 +1,6 @@
 Welcome to the BookwormAdventuresDeluxe2 Wiki!
 
-**Team Members:**\
+### Team Members:\
 Jawad Hossain    (jhossain)\
 Arden Bautista   (arden2)\
 Kate Vlaar       (vlaar)\
