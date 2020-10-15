@@ -1,5 +1,13 @@
 Welcome to the BookwormAdventuresDeluxe2 Wiki!
 
+Team Members:
+Jawad Hossain    (jhossain)
+Arden Bautista   (arden2)
+Kate Vlaar       (vlaar)
+Isaak Coleman    (gcoleman)
+Richmond Naviza  (naviza)
+Hudson shykowski (shykowsk)
+
 ### Deliverables (Project Part 2):
 - [Product Backlog](https://github.com/CMPUT301F20T15/BookwormAdventuresDeluxe2/wiki/Product-Backlog)  
 - [Storyboard Sequences](https://github.com/CMPUT301F20T15/BookwormAdventuresDeluxe2/wiki/Storyboard-Sequences)
