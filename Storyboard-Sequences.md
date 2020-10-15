@@ -1,1 +1,1 @@
- test
+[[https://github.com/CMPUT301F20T15/BookwormAdventuresDeluxe2/blob/master/docs/storyboard/StoryBoardComplete.png]]
