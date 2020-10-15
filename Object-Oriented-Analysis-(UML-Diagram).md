@@ -1,1 +1,1 @@
-single image
+[[https://github.com/CMPUT301F20T15/BookwormAdventuresDeluxe2/blob/master/docs/UML/UMLPart2.png]]
