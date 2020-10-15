@@ -1,1 +1,2 @@
-  das
+[[https://github.com/CMPUT301F20T15/BookwormAdventuresDeluxe2/blob/master/docs/storyboard/User%20Interface%20Mockups/US%2001.01.01.png]]
+[[https://github.com/CMPUT301F20T15/BookwormAdventuresDeluxe2/blob/master/docs/storyboard/User%20Interface%20Mockups/US%2001.02.01.png]]
