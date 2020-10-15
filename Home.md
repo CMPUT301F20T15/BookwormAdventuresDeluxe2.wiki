@@ -6,7 +6,7 @@ Arden Bautista   (arden2)\
 Kate Vlaar       (vlaar)\
 Isaak Coleman    (gcoleman)\
 Richmond Naviza  (naviza)\
-Hudson shykowski (shykowsk)\
+Hudson shykowski (shykowsk)
 
 ### Deliverables (Project Part 2):
 - [Product Backlog](https://github.com/CMPUT301F20T15/BookwormAdventuresDeluxe2/wiki/Product-Backlog)  
