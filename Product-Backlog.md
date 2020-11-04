@@ -1,5 +1,5 @@
 ## Live Version Here:
-https://cmput301.atlassian.net/secure/RapidBoard.jspa?rapidView=1&projectKey=CMPUT\
+https://cmput301.atlassian.net/secure/RapidBoard.jspa?rapidView=1&projectKey=CMPUT
 
 ## Books
 
