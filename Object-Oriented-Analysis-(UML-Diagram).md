@@ -1,3 +1,3 @@
-DrawIO: https://app.diagrams.net/#G166jn_Ujv6HF29XzW1Nu1ZhKzftsmaM8I
+DrawIO: https://app.diagrams.net/#G1QvrmS0fOOBo4zdsHI5RjJ1ByDKKu3Jfg
 
-[[https://github.com/CMPUT301F20T15/BookwormAdventuresDeluxe2/blob/master/docs/BAD2-UMLPart3.png]]
+[[https://github.com/CMPUT301F20T15/BookwormAdventuresDeluxe2/blob/master/docs/BAD2-UMLPart4.png]]
