@@ -68,13 +68,13 @@ Story Points: 2
 
 ## Searching
 
-**US 03.01.01** - **_As a borrower, I want to specify a keyword, and search for all books that are not currently accepted or borrowed whose description contains the keyword._**
+~**US 03.01.01** - **_As a borrower, I want to specify a keyword, and search for all books that are not currently accepted or borrowed whose description contains the keyword._**~
 
 Rationale: So that borrowers can search for books available using a keyword and refine search results.\
 Risk: High\
 Story Points: 3
 
-**US 03.02.01** - **_As a borrower, I want search results to show each book with its description, owner username, and status._**
+~**US 03.02.01** - **_As a borrower, I want search results to show each book with its description, owner username, and status._**~
 
 Rationale: So that borrowers have a list view with information about the books available and choose to send a borrow request based on the status.\
 Risk: Medium\
@@ -94,7 +94,7 @@ Rationale: So that borrowers can keep track of their request, find information a
 Risk: Low\
 Story Points: 2
 
-**US 04.03.01** - **_As an owner, I want to be notified of a request._**
+~**US 04.03.01** - **_As an owner, I want to be notified of a request._**~
 
 Rationale: So that owners are aware of new requests on their books.\
 Risk: Low\
@@ -120,7 +120,7 @@ Rationale: So that the person who requested knows that they won’t be able to b
 Risk: Medium\
 Story Points: 2
 
-**US 05.03.01** - **_As a borrower, I want to be notified of an accepted request._**
+~**US 05.03.01** - **_As a borrower, I want to be notified of an accepted request._**~
 
 Rationale: So that borrowers know if they have successfully borrowed a book\
 Risk: Low\
@@ -134,13 +134,13 @@ Story Points: 2
 
 ## Borrowing
 
-**US 06.01.01** - **_As an owner, I want to hand over a book by scanning the book ISBN code and denoting the book as borrowed._**
+~**US 06.01.01** - **_As an owner, I want to hand over a book by scanning the book ISBN code and denoting the book as borrowed._**~
 
 Rationale: So that owners can scan the ISBN to ensure the correct book is handed over.\
 Risk: High\
 Story Points: 2
 
-**US 06.02.01** - **_As a borrower, I want to receive an accepted book by scanning the book ISBN code to confirm I have borrowed it._**
+~**US 06.02.01** - **_As a borrower, I want to receive an accepted book by scanning the book ISBN code to confirm I have borrowed it._**~
 
 Rationale: So that borrowers can scan the ISBN to ensure the right book is borrowed when receiving a book.\
 Risk: High\
@@ -154,13 +154,13 @@ Story Points: 2
 
 ## Returning
 
-**US 07.01.01** - **_As a borrower, I want to hand over a book I borrowed by scanning the book ISBN code to denote the book as available._**
+~**US 07.01.01** - **_As a borrower, I want to hand over a book I borrowed by scanning the book ISBN code to denote the book as available._**~
 
 Rationale: So that borrowers can ensure the right book is being returned by scanning the ISBN.\
 Risk: High\
 Story Points: 2
 
-**US 07.02.01** - **_As an owner, I want to receive a returned book by scanning the book ISBN code to confirm I have it available._**
+~**US 07.02.01** - **_As an owner, I want to receive a returned book by scanning the book ISBN code to confirm I have it available._**~
 
 Rationale: So that owners can ensure the right book is being received by scanning the ISBN.\
 Risk: High\
