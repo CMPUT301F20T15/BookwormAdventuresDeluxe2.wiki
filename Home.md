@@ -14,6 +14,7 @@ Hudson shykowski (shykowsk)
 - [User Interface Mockups](https://github.com/CMPUT301F20T15/BookwormAdventuresDeluxe2/wiki/User-Interface-Mockups)    
 - [Object Oriented Analysis (UML Diagram)](https://github.com/CMPUT301F20T15/BookwormAdventuresDeluxe2/wiki/Object-Oriented-Analysis-(UML-Diagram))
 - [Javadoc](https://github.com/CMPUT301F20T15/BookwormAdventuresDeluxe2-Javadocs)
+- [Demo Video](https://drive.google.com/file/d/150PFqZhYIhpwM-ffT5sPvHTz5cR6CzyY/view?usp=sharing)
 
 
 
